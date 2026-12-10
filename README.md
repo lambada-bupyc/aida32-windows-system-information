@@ -1,0 +1,1 @@
+# aida32-windows-system-information
